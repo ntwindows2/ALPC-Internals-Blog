@@ -1,0 +1,3 @@
+theme: jekyll-theme-hacker
+title: "Reversing Windows ALPC Internals"
+description: "Tracing ALPC from Syscall to Kernel Message Queues — A Kernel Debugging Journey"

@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Word temp files
+~$*.docx
+
+# Build artifacts
+*.iobj
+*.ipdb
+*.exe
+*.obj
+*.pdb
+x64/
+
+# Conversion script (not needed on site)
+md_to_docx.py
+
+# Generated docs (source MD is what matters)
+*.docx
